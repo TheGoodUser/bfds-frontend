@@ -1,0 +1,112 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: white;
+  min-height: 100vh;
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+}
+
+.header p {
+  text-align: center;
+  font-size: 3rem;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}
+
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.welcome-text {
+  color: black;
+  font-size: 3rem;
+  font-weight: 300;
+  animation: fadeIn 0.8s ease;
+}
+
+span {
+  color: seagreen;
+  font-weight: 400;
+}
+
+.avtar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 170px;
+  width: 170px;
+  border-radius: 200px;
+  border: 2px gray solid;
+}
+
+.avtar img {
+  border-radius: 200px;
+  height: 160px;
+  width: 160px;
+  background-position: center;
+  background-size: contain;
+}
+
+button {
+  background: linear-gradient(90deg, #ff416c 0%, #ff4b2b 100%);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 32px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(255, 65, 108, 0.2);
+  transition: background 0.3s, transform 0.2s, opacity 0.3s;
+  margin-top: 20px;
+}
+
+button:hover:not(:disabled) {
+  background: linear-gradient(90deg, #ff4b2b 0%, #ff416c 100%);
+  transform: translateY(-2px) scale(1.04);
+}
+
+button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+  background: linear-gradient(90deg, #ccc 0%, #999 100%) !important;
+}
+
+.logout-loading {
+  background: linear-gradient(90deg, #ccc 0%, #999 100%) !important;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .welcome-text {
+    font-size: 2.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .welcome-text {
+    font-size: 2rem;
+  }
+}

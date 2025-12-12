@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instagram</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="shortcut icon" href="./assets/fevicon.png" type="image/x-icon" />
+  </head>
+  <body>
+    <div class="main">
+      <img src="./assets/background.png" alt="background" />
+
+      <div class="auth">
+        <img src="./assets/instagram-word-logo.svg" alt="instagram-word" />
+
+        <form>
+          <input
+            type="email"
+            name="email"
+            placeholder="Phone number, username, or email"
+          />
+          <input type="password" placeholder="Password" name="password" />
+          <button type="submit" value="login">Log in</button>
+          <!-- OR -->
+          <div class="or-divider">
+            <hr />
+            <p>OR</p>
+            <hr />
+          </div>
+
+          <!-- facebook login -->
+          <div class="login-facebook">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 16 16"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M8 0C3.6 0 0 3.6 0 8c0 4 2.9 7.3 6.8 7.9v-5.6h-2V8h2V6.2c0-2 1.2-3.1 3-3.1.9 0 1.8.2 1.8.2v2h-1c-1 0-1.3.6-1.3 1.3V8h2.2l-.4 2.3H9.2v5.6C13.1 15.3 16 12 16 8c0-4.4-3.6-8-8-8Z"
+                fill="#1877f2"
+              />
+            </svg>
+
+            <p>Log in with Facebook</p>
+          </div>
+
+          <!-- forgot -->
+
+          <div class="password-forgot">
+            <p>Forgot password?</p>
+          </div>
+
+          <!-- Incorrect password OR Other Error-->
+          <div class="error-message">
+            <p>
+              Sorry, your password was incorrect. Please <br />double-check your
+              password.
+            </p>
+          </div>
+
+          <!-- sign up -->
+
+          <div class="sign-up">
+            <p>Don't have an account?</p>
+            <span>Sign up</span>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div class="spacer"></div>
+
+    <div class="footer">
+      <ul>
+        <li>Meta</li>
+        <li>About</li>
+        <li>Blog</li>
+        <li>Jobs</li>
+        <li>Help</li>
+        <li>API</li>
+        <li>Privacy</li>
+        <li>Terms</li>
+        <li>Locations</li>
+        <li>Instagram Lite</li>
+        <li>Meta AI</li>
+        <li>Meta AI Articles</li>
+        <li>Threads</li>
+        <li>Contact Uploading & Non - Users</li>
+        <li>Meta Verified</li>
+      </ul>
+      <p>© 2025 Instagram from Meta</p>
+    </div>
+  </body>
+  <script src="./script.js" type="module"></script>
+</html>
